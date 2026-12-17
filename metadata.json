@@ -1,0 +1,6 @@
+{
+  "name": "Block Blast — Powered by Waney & Co",
+  "description": "High-end dark neon 8x8 Block Blast puzzle game with glossy 3D-beveled blocks, combo particle explosions, synthesized audio, and installable PWA support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

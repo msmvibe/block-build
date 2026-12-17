@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <radialGradient id="bgGlow" cx="50%" cy="48%" r="60%">
+      <stop offset="0%" stop-color="#142038"/>
+      <stop offset="100%" stop-color="#0b0e14"/>
+    </radialGradient>
+    <filter id="neonGlow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="10" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <linearGradient id="bCyan" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#67E8F9"/>
+      <stop offset="48%" stop-color="#06B6D4"/>
+      <stop offset="100%" stop-color="#0E7490"/>
+    </linearGradient>
+    <linearGradient id="bViolet" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#DDD6FE"/>
+      <stop offset="48%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#5B21B6"/>
+    </linearGradient>
+    <linearGradient id="bAmber" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FDE68A"/>
+      <stop offset="48%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#B45309"/>
+    </linearGradient>
+    <linearGradient id="bRose" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FDA4AF"/>
+      <stop offset="48%" stop-color="#F43F5E"/>
+      <stop offset="100%" stop-color="#9F1239"/>
+    </linearGradient>
+    <linearGradient id="bEmerald" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6EE7B7"/>
+      <stop offset="48%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#047857"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Dark #0b0e14 App Icon Canvas -->
+  <rect width="512" height="512" rx="112" fill="url(#bgGlow)"/>
+  <rect x="14" y="14" width="484" height="484" rx="100" stroke="rgba(255,255,255,0.09)" stroke-width="3"/>
+
+  <!-- Subtle Grid Backdrop -->
+  <g opacity="0.12" stroke="#94A3B8" stroke-width="1.5">
+    <line x1="106" y1="72" x2="106" y2="440"/>
+    <line x1="406" y1="72" x2="406" y2="440"/>
+    <line x1="72" y1="106" x2="440" y2="106"/>
+    <line x1="72" y1="406" x2="440" y2="406"/>
+  </g>
+
+  <!-- 4x5 Glowing 3D Neon Puzzle Blocks forming "B" -->
+  <g filter="url(#neonGlow)">
+    <!-- Row 0: [1,1,1,0] (Cyan top bar) -->
+    <g>
+      <rect x="116" y="76" width="64" height="64" rx="14" fill="url(#bCyan)" stroke="rgba(165,243,252,0.55)" stroke-width="1.5"/>
+      <rect x="123" y="83" width="50" height="22" rx="8" fill="rgba(255,255,255,0.34)"/>
+      <rect x="188" y="76" width="64" height="64" rx="14" fill="url(#bCyan)" stroke="rgba(165,243,252,0.55)" stroke-width="1.5"/>
+      <rect x="195" y="83" width="50" height="22" rx="8" fill="rgba(255,255,255,0.34)"/>
+      <rect x="260" y="76" width="64" height="64" rx="14" fill="url(#bViolet)" stroke="rgba(221,214,254,0.55)" stroke-width="1.5"/>
+      <rect x="267" y="83" width="50" height="22" rx="8" fill="rgba(255,255,255,0.34)"/>
+    </g>
+
+    <!-- Row 1: [1,0,0,1] (Cyan spine + Violet upper loop) -->
+    <g>
+      <rect x="116" y="148" width="64" height="64" rx="14" fill="url(#bCyan)" stroke="rgba(165,243,252,0.55)" stroke-width="1.5"/>
+      <rect x="123" y="155" width="50" height="22" rx="8" fill="rgba(255,255,255,0.34)"/>
+      <rect x="332" y="148" width="64" height="64" rx="14" fill="url(#bViolet)" stroke="rgba(221,214,254,0.55)" stroke-width="1.5"/>
+      <rect x="339" y="155" width="50" height="22" rx="8" fill="rgba(255,255,255,0.34)"/>
+    </g>
+
+    <!-- Row 2: [1,1,1,0] (Amber & Emerald center waist) -->
+    <g>
+      <rect x="116" y="220" width="64" height="64" rx="14" fill="url(#bEmerald)" stroke="rgba(167,243,208,0.55)" stroke-width="1.5"/>
+      <rect x="123" y="227" width="50" height="22" rx="8" fill="rgba(255,255,255,0.32)"/>
+      <rect x="188" y="220" width="64" height="64" rx="14" fill="url(#bAmber)" stroke="rgba(253,230,138,0.55)" stroke-width="1.5"/>
+      <rect x="195" y="227" width="50" height="22" rx="8" fill="rgba(255,255,255,0.36)"/>
+      <rect x="260" y="220" width="64" height="64" rx="14" fill="url(#bAmber)" stroke="rgba(253,230,138,0.55)" stroke-width="1.5"/>
+      <rect x="267" y="227" width="50" height="22" rx="8" fill="rgba(255,255,255,0.36)"/>
+    </g>
+
+    <!-- Row 3: [1,0,0,1] (Emerald spine + Rose lower loop) -->
+    <g>
+      <rect x="116" y="292" width="64" height="64" rx="14" fill="url(#bEmerald)" stroke="rgba(167,243,208,0.55)" stroke-width="1.5"/>
+      <rect x="123" y="299" width="50" height="22" rx="8" fill="rgba(255,255,255,0.32)"/>
+      <rect x="332" y="292" width="64" height="64" rx="14" fill="url(#bRose)" stroke="rgba(254,205,211,0.55)" stroke-width="1.5"/>
+      <rect x="339" y="299" width="50" height="22" rx="8" fill="rgba(255,255,255,0.32)"/>
+    </g>
+
+    <!-- Row 4: [1,1,1,0] (Rose bottom bar) -->
+    <g>
+      <rect x="116" y="364" width="64" height="64" rx="14" fill="url(#bRose)" stroke="rgba(254,205,211,0.55)" stroke-width="1.5"/>
+      <rect x="123" y="371" width="50" height="22" rx="8" fill="rgba(255,255,255,0.32)"/>
+      <rect x="188" y="364" width="64" height="64" rx="14" fill="url(#bRose)" stroke="rgba(254,205,211,0.55)" stroke-width="1.5"/>
+      <rect x="195" y="371" width="50" height="22" rx="8" fill="rgba(255,255,255,0.32)"/>
+      <rect x="260" y="364" width="64" height="64" rx="14" fill="url(#bAmber)" stroke="rgba(253,230,138,0.55)" stroke-width="1.5"/>
+      <rect x="267" y="371" width="50" height="22" rx="8" fill="rgba(255,255,255,0.36)"/>
+    </g>
+  </g>
+</svg>
